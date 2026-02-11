@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="lib/bootstrap.min.css" />
+    <style>
+        .navbar-nav .nav-link.active {
+            color: #fff;
+        }   
+        
+        .nav-link {
+            text-align: center;
+        }
+
+        section {
+            height: 100vh;
+            background-color: rgb(240, 240, 240);
+            padding-top: 69px;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+    </style>
+</head>
+<body>
+    <header id="cabecalho">
+        <div class="navbar navbar-expand-lg navbar-light bg-light">
+            <div class="container">
+                <h1>Título do Site</h1>
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <nav class="collapse navbar-collapse justify-content-end" id="menu"> 
+                    <ul class="navbar-nav nav-pills">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#início">Início</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#produtos">Produtos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#promocoes">Promoções</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contato">Contato</a>
+                        </li>
+                    </ul>
+                </nav>
+                <button id="btn-checar-emails" type="button" class="btn btn-warning">Checar Emails
+            </div>
+        </div>
+    </header>
+    <div data-bs-spy="scroll" data-bs-target="#cabecalho">
+        <section id="início">
+            <h2>Início</h2>
+        </section>
+        <section id="produtos">
+            <h2>Produtos</h2>
+            <div class="container">
+                <nav class="nav nav-pills">
+                    <button type="button" class="nav-link active" data-bs-toggle="tab" data-bs-target="#eletronicos">Eletrônicos</button>
+                    <button type="button" class="nav-link" data-bs-toggle="tab" data-bs-target="#moda-masculina">Moda Masculina</button>
+                    <button type="button" class="nav-link" data-bs-toggle="tab" data-bs-target="#moda-feminina">Moda Feminina</button>
+                </nav>
+                <div class="tab-content mt-3">
+                    <div class="tab-pane fade show active" id="eletronicos">
+                        <p>Conteúdo de Eletrônicos</p>
+                    </div>
+                    <div class="tab-pane fade" id="moda-masculina">
+                        <p>Conteúdo de Moda Masculina</p>
+                    </div>
+                    <div class="tab-pane fade" id="moda-feminina">
+                        <p>Conteúdo de Moda Feminina</p>
+                    </div>
+            </div>
+        </section>
+        <section id="promocoes">
+            <h2>Promoções</h2>
+        </section>
+        <section id="contato">
+            <h2>Contato</h2>
+        </section>
+    </div>
+
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div class="toast" id="mansagens-alerta">
+            <header class="toast-header">
+                <strong>Importante</strong>
+            </header>
+            <div class="toast-body">
+                Você possui um cupom de desconto para utilizar em sua próxima compra. Aproveite!
+                <div class="d-flex justify-content-end">
+                    <button class="btn btn-sm btn-danger" data-bs-dismiss="toast">Fechar</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="lib/bootstrap.bundle.min.js"></script>
+    <script>
+        const ativadorToast = document.getElementById('btn-checar-emails');
+        const mensagem = document.getElementById('mansagens-alerta');
+
+        if (ativadorToast){
+            ativadorToast.addEventListener('click', function(){
+                const toast = new bootstrap.Toast(mensagem);
+                toast.show();
+            })
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EBAC - Bootstrap Avançado</title>
+    <link rel="stylesheet" href="lib/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <strong>EBAC</strong> Shop
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav nav-pills">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#carousel">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#produtos">Produtos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#sobre">Sobre</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contato">Contato</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Carousel de Imagens -->
+    <div id="carousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carousel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#carousel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#carousel" data-bs-slide-to="2"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active" data-bs-interval="5000">
+                <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1200&q=80" class="d-block w-100 carousel-img" alt="E-commerce">
+                <div class="carousel-caption d-none d-md-block">
+                    <h2 class="display-4">Bem-vindo ao EBAC Shop</h2>
+                    <p class="lead">Os melhores produtos com qualidade premium</p>
+                    <a href="#produtos" class="btn btn-primary btn-lg">Ver Produtos</a>
+                </div>
+            </div>
+            <div class="carousel-item" data-bs-interval="5000">
+                <img src="https://images.unsplash.com/photo-1472851294608-062f824d29cc?w=1200&q=80" class="d-block w-100 carousel-img" alt="Promoções">
+                <div class="carousel-caption d-none d-md-block">
+                    <h2 class="display-4">Promoções Imperdíveis</h2>
+                    <p class="lead">Até 50% de desconto em produtos selecionados</p>
+                    <a href="#produtos" class="btn btn-warning btn-lg">Aproveitar</a>
+                </div>
+            </div>
+            <div class="carousel-item" data-bs-interval="5000">
+                <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=1200&q=80" class="d-block w-100 carousel-img" alt="Novidades">
+                <div class="carousel-caption d-none d-md-block">
+                    <h2 class="display-4">Novidades Semanais</h2>
+                    <p class="lead">Confira os lançamentos da semana</p>
+                    <a href="#produtos" class="btn btn-success btn-lg">Descobrir</a>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+            <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+            <span class="visually-hidden">Próximo</span>
+        </button>
+    </div>
+
+    <!-- Seção de Produtos com Grid Responsivo -->
+    <section id="produtos" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-4">Nossos Produtos</h2>
+                <p class="lead text-muted"> Qualidade e preço justo em um só lugar</p>
+                <hr class="my-4" style="max-width: 100px; margin: 0 auto;">
+            </div>
+            
+            <div class="row g-4">
+                <!-- Card 1 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm product-card">
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&q=80" class="card-img-top" alt="Fone de Ouvido">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Fone Bluetooth Pro</h5>
+                            <p class="card-text text-muted">Fone de ouvido sem fio com cancelamento de ruído ativo e som surround 360°.</p>
+                            <div class="mt-auto">
+                                <h4 class="text-primary">R$ 299,90</h4>
+                                <div class="d-flex gap-2 mt-3">
+                                    <button class="btn btn-outline-primary flex-grow-1" data-bs-toggle="modal" data-bs-target="#modal-produto-1">Ver Detalhes</button>
+                                    <button class="btn btn-primary flex-grow-1">Comprar</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-transparent border-top-0">
+                            <small class="text-muted">⭐⭐⭐⭐⭐ (124 avaliações)</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm product-card">
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&q=80" class="card-img-top" alt="Smartwatch">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Smartwatch Elite</h5>
+                            <p class="card-text text-muted">Relógio inteligente com monitoramento de saúde, GPS integrado e resistência à água.</p>
+                            <div class="mt-auto">
+                                <h4 class="text-primary">R$ 1.499,90</h4>
+                                <div class="d-flex gap-2 mt-3">
+                                    <button class="btn btn-outline-primary flex-grow-1" data-bs-toggle="modal" data-bs-target="#modal-produto-2">Ver Detalhes</button>
+                                    <button class="btn btn-primary flex-grow-1">Comprar</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-transparent border-top-0">
+                            <small class="text-muted">⭐⭐⭐⭐ (89 avaliações)</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm product-card">
+                        <div class="badge bg-danger position-absolute top-0 end-0 m-2">-30%</div>
+                        <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=400&q=80" class="card-img-top" alt="Câmera">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Câmera Mirrorless X</h5>
+                            <p class="card-text text-muted">Câmera profissional com sensor full-frame, vídeo 4K e conexão Wi-Fi.</p>
+                            <div class="mt-auto">
+                                <h4 class="text-primary"><small class="text-muted text-decoration-line-through">R$ 4.999,90</small> R$ 3.499,90</h4>
+                                <div class="d-flex gap-2 mt-3">
+                                    <button class="btn btn-outline-primary flex-grow-1" data-bs-toggle="modal" data-bs-target="#modal-produto-3">Ver Detalhes</button>
+                                    <button class="btn btn-primary flex-grow-1">Comprar</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-transparent border-top-0">
+                            <small class="text-muted">⭐⭐⭐⭐⭐ (56 avaliações)</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm product-card">
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80" class="card-img-top" alt="Tênis">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">TêniRunning Ultra</h5>
+                            <p class="card-text text-muted">Tênis de corrida com tecnologia de amortecimento e respirabilidade máxima.</p>
+                            <div class="mt-auto">
+                                <h4 class="text-primary">R$ 599,90</h4>
+                                <div class="d-flex gap-2 mt-3">
+                                    <button class="btn btn-outline-primary flex-grow-1" data-bs-toggle="modal" data-bs-target="#modal-produto-4">Ver Detalhes</button>
+                                    <button class="btn btn-primary flex-grow-1">Comprar</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-transparent border-top-0">
+                            <small class="text-muted">⭐⭐⭐⭐⭐ (203 avaliações)</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm product-card">
+                        <div class="badge bg-success position-absolute top-0 end-0 m-2">Novo</div>
+                        <img src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=400&q=80" class="card-img-top" alt="Mochila">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Mochila Travel Pro</h5>
+                            <p class="card-text text-muted">Mochila antifurto com carregador USB e compartimento para notebook.</p>
+                            <div class="mt-auto">
+                                <h4 class="text-primary">R$ 349,90</h4>
+                                <div class="d-flex gap-2 mt-3">
+                                    <button class="btn btn-outline-primary flex-grow-1" data-bs-toggle="modal" data-bs-target="#modal-produto-5">Ver Detalhes</button>
+                                    <button class="btn btn-primary flex-grow-1">Comprar</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-transparent border-top-0">
+                            <small class="text-muted">⭐⭐⭐⭐ (67 avaliações)</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm product-card">
+                        <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=400&q=80" class="card-img-top" alt="Speaker">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Caixa de Som Waterproof</h5>
+                            <p class="card-text text-muted">Caixa de som Bluetooth à prova d'água com 24h de bateria.</p>
+                            <div class="mt-auto">
+                                <h4 class="text-primary">R$ 449,90</h4>
+                                <div class="d-flex gap-2 mt-3">
+                                    <button class="btn btn-outline-primary flex-grow-1" data-bs-toggle="modal" data-bs-target="#modal-produto-6">Ver Detalhes</button>
+                                    <button class="btn btn-primary flex-grow-1">Comprar</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-transparent border-top-0">
+                            <small class="text-muted">⭐⭐⭐⭐⭐ (312 avaliações)</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre -->
+    <section id="sobre" class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&q=80" class="img-fluid rounded shadow" alt="Sobre nós">
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="display-4">Sobre a EBAC Shop</h2>
+                    <p class="lead text-muted">Qualidade, inovação e compromisso com você!</p>
+                    <p>Somos uma empresa comprometida em oferecer os melhores produtos tecnológicos do mercado, com atendimento personalizado e garantia de satisfação.</p>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">✓ Produtos originais com garantia</li>
+                        <li class="mb-2">✓ Entrega para todo o Brasil</li>
+                        <li class="mb-2">✓ Parcelamento em até 12x</li>
+                        <li class="mb-2">✓ Suporte técnico especializado</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contato" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-4">Fale Conosco</h2>
+                <p class="lead text-muted">Tire suas dúvidas ou faça seu pedido</p>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <form>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label for="nome" class="form-label">Nome</label>
+                                <input type="text" class="form-control" id="nome" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="email" class="form-label">E-mail</label>
+                                <input type="email" class="form-control" id="email" required>
+                            </div>
+                            <div class="col-12">
+                                <label for="assunto" class="form-label">Assunto</label>
+                                <select class="form-select" id="assunto">
+                                    <option value="">Selecione...</option>
+                                    <option value="pedido">Meu Pedido</option>
+                                    <option value="duvida">Dúvida sobre produto</option>
+                                    <option value="outro">Outro</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label for="mensagem" class="form-label">Mensagem</label>
+                                <textarea class="form-control" id="mensagem" rows="5" required></textarea>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-primary btn-lg w-100">Enviar Mensagem</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <h5>EBAC Shop</h5>
+                    <p class="text-muted">Sua loja de tecnologia de confiança</p>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h5>Links Rápidos</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#produtos" class="text-white text-decoration-none">Produtos</a></li>
+                        <li><a href="#sobre" class="text-white text-decoration-none">Sobre Nós</a></li>
+                        <li><a href="#contato" class="text-white text-decoration-none">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h5>Contato</h5>
+                    <p class="text-muted mb-1">📧 contato@ebacshop.com.br</p>
+                    <p class="text-muted mb-1">📞 (11) 99999-9999</p>
+                    <p class="text-muted">📍 São Paulo, SP</p>
+                </div>
+            </div>
+            <hr class="my-3">
+            <div class="text-center">
+                <p class="mb-0">© 2025 EBAC Shop. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modais de Detalhes dos Produtos -->
+    <div class="modal fade" id="modal-produto-1" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Fone Bluetooth Pro - Detalhes</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&q=80" class="img-fluid rounded" alt="Fone">
+                        </div>
+                        <div class="col-md-6">
+                            <h4>Especificações:</h4>
+                            <ul>
+                                <li>Versão Bluetooth 5.0</li>
+                                <li>Cancelamento de ruído ativo</li>
+                                <li>Bateria: 30 horas</li>
+                                <li>Carregamento rápido</li>
+                                <li>Microfone integrado</li>
+                            </ul>
+                            <h4 class="text-primary">R$ 299,90</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                    <button type="button" class="btn btn-primary">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modal-produto-2" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Smartwatch Elite - Detalhes</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&q=80" class="img-fluid rounded" alt="Smartwatch">
+                        </div>
+                        <div class="col-md-6">
+                            <h4>Especificações:</h4>
+                            <ul>
+                                <li>Tela AMOLED 1.4"</li>
+                                <li>Monitoramento de frequência cardíaca</li>
+                                <li>GPS integrado</li>
+                                <li>Resistência à água 5ATM</li>
+                                <li>Bateria: 7 dias</li>
+                            </ul>
+                            <h4 class="text-primary">R$ 1.499,90</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                    <button type="button" class="btn btn-primary">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modal-produto-3" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Câmera Mirrorless X - Detalhes</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=400&q=80" class="img-fluid rounded" alt="Câmera">
+                        </div>
+                        <div class="col-md-6">
+                            <h4>Especificações:</h4>
+                            <ul>
+                                <li>Sensor full-frame 45MP</li>
+                                <li>Vídeo 8K RAW</li>
+                                <li>ISO até 102400</li>
+                                <li>Wi-Fi e Bluetooth</li>
+                                <li>Estabilização de imagem 5 eixos</li>
+                            </ul>
+                            <h4 class="text-primary"><small class="text-muted text-decoration-line-through">R$ 4.999,90</small> R$ 3.499,90</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                    <button type="button" class="btn btn-primary">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modal-produto-4" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">TêniRunning Ultra - Detalhes</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80" class="img-fluid rounded" alt="Tênis">
+                        </div>
+                        <div class="col-md-6">
+                            <h4>Especificações:</h4>
+                            <ul>
+                                <li>Tecnologia Zoom Air</li>
+                                <li>Cabedal respirável</li>
+                                <li>Solado de borracha</li>
+                                <li>Peso: 280g</li>
+                                <li>Indicado para corrida</li>
+                            </ul>
+                            <h4 class="text-primary">R$ 599,90</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                    <button type="button" class="btn btn-primary">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modal-produto-5" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Mochila Travel Pro - Detalhes</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <img src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=400&q=80" class="img-fluid rounded" alt="Mochila">
+                        </div>
+                        <div class="col-md-6">
+                            <h4>Especificações:</h4>
+                            <ul>
+                                <li>Material: Nylon antichamas</li>
+                                <li>Carregador USB integrado</li>
+                                <li>Compartimento para notebook 15"</li>
+                                <li>Antifurto com fechadura</li>
+                                <li>Capacidade: 30L</li>
+                            </ul>
+                            <h4 class="text-primary">R$ 349,90</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                    <button type="button" class="btn btn-primary">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modal-produto-6" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Caixa de Som Waterproof - Detalhes</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=400&q=80" class="img-fluid rounded" alt="Caixa de Som">
+                        </div>
+                        <div class="col-md-6">
+                            <h4>Especificações:</h4>
+                            <ul>
+                                <li>Potência: 40W RMS</li>
+                                <li>IP67: À prova d'água e poeira</li>
+                                <li>Bateria: 24 horas</li>
+                                <li>PartyBoost</li>
+                                <li>Bluetooth 5.1</li>
+                            </ul>
+                            <h4 class="text-primary">R$ 449,90</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                    <button type="button" class="btn btn-primary">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="lib/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
